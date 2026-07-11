@@ -1,0 +1,40 @@
+---
+const items = [
+  {
+    title: "Les agences",
+    sub: "Trop de réunions, peu de livrables",
+    desc: "Vous payez leur structure, pas votre ROI. Les délais s'étirent, la réactivité s'évapore.",
+  },
+  {
+    title: "Les freelances",
+    sub: "Exécutent sans vision globale",
+    desc: "Chacun son silo, et c'est vous qui coordonnez tout le monde. Épuisant, et sans stratégie d'ensemble.",
+  },
+  {
+    title: "Le recrutement",
+    sub: "Trop lent, trop risqué",
+    desc: "Six mois pour trouver un profil senior, un pari RH coûteux. MarketingJoy vous donne cette expertise en 48 h.",
+  },
+];
+---
+
+<section class="border-t border-line bg-card/40">
+  <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
+    <p class="mb-4 text-xs font-medium uppercase tracking-[0.22em] text-joy">Le constat</p>
+    <h2 class="max-w-3xl text-3xl font-light leading-tight tracking-[-0.03em] sm:text-5xl">
+      Une PME n'a pas besoin de plus de bras.<br />
+      Elle a besoin d'un <em>meilleur cerveau marketing</em>.
+    </h2>
+    <div class="mt-14 grid grid-cols-1 gap-4 md:grid-cols-3">
+      {
+        items.map((item) => (
+          <div class="rounded-2xl border border-line bg-background p-8">
+            <h3 class="text-lg font-medium">{item.title}</h3>
+            <p class="mt-1 text-sm text-joy">{item.sub}</p>
+            <p class="mt-4 leading-relaxed text-ink-2">{item.desc}</p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>

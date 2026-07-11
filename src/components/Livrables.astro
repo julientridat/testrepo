@@ -1,0 +1,33 @@
+---
+const livrables = [
+  "Campagnes d'acquisition",
+  "Séquences email & LinkedIn",
+  "Landing pages & tunnels express",
+  "Pitch decks & assets de vente",
+  "Contenus & ligne éditoriale",
+  "Lancements de produit",
+  "Automatisations IA",
+  "Analyses concurrentielles",
+  "Scripts commerciaux",
+];
+---
+
+<section class="border-t border-line bg-card/40">
+  <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
+    <p class="mb-4 text-xs font-medium uppercase tracking-[0.22em] text-joy">Ce que vous pouvez demander</p>
+    <h2 class="max-w-3xl text-3xl font-light leading-tight tracking-[-0.03em] sm:text-5xl">
+      Tout ce qu'une direction marketing <em>produit vraiment</em>.
+    </h2>
+    <ul class="mt-12 flex flex-wrap gap-3">
+      {
+        livrables.map((item) => (
+          <li class="rounded-full border border-line bg-background px-5 py-2.5 text-sm text-ink-2">{item}</li>
+        ))
+      }
+    </ul>
+    <p class="mt-8 max-w-2xl text-sm leading-relaxed text-ink-3">
+      La publicité Meta et Google est couverte au niveau créatif (angles, messages, scripts, visuels) ;
+      l'achat média et l'envoi de la prospection restent de votre côté.
+    </p>
+  </div>
+</section>

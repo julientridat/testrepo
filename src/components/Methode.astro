@@ -1,0 +1,39 @@
+---
+const steps = [
+  {
+    num: "1",
+    title: "On se parle 30 minutes",
+    desc: "Un appel découverte offert pour valider vos priorités et vérifier que le modèle correspond à votre situation. Pas de pitch, un diagnostic.",
+  },
+  {
+    num: "2",
+    title: "Semaine 1 : Starter Pack offert",
+    desc: "Audit, positionnement, message, plan de production 30 jours. Les fondations sont posées — elles restent à vous, quoi qu'il arrive.",
+  },
+  {
+    num: "3",
+    title: "Vous demandez, je livre",
+    desc: "Demandes illimitées, une active à la fois, livrée en 48–72 h. Une fois validée, on passe à la suivante. Simple, rapide, sans friction.",
+  },
+];
+---
+
+<section id="methode" class="scroll-mt-20">
+  <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
+    <p class="mb-4 text-xs font-medium uppercase tracking-[0.22em] text-joy">Comment ça marche</p>
+    <h2 class="max-w-3xl text-3xl font-light leading-tight tracking-[-0.03em] sm:text-5xl">
+      Aussi simple qu'un <em>abonnement</em>.
+    </h2>
+    <ol class="mt-14 grid grid-cols-1 gap-4 md:grid-cols-3">
+      {
+        steps.map((step) => (
+          <li class="rounded-2xl border border-line bg-card p-8">
+            <span aria-hidden="true" class="font-serif text-4xl italic text-joy">{step.num}</span>
+            <h3 class="mt-4 text-lg font-medium">{step.title}</h3>
+            <p class="mt-3 leading-relaxed text-ink-2">{step.desc}</p>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>

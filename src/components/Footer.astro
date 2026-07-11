@@ -1,0 +1,14 @@
+---
+import { CONTACT_EMAIL } from "@/lib/site";
+const year = new Date().getFullYear();
+---
+
+<footer class="border-t border-line">
+  <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 py-10 text-sm text-ink-3 sm:flex-row sm:px-8">
+    <p>© {year} MarketingJoy — Direction marketing en abonnement.</p>
+    <div class="flex items-center gap-6">
+      <a href={`mailto:${CONTACT_EMAIL}`} class="transition-colors hover:text-ink">{CONTACT_EMAIL}</a>
+      <a href="https://julientridat.com" rel="noopener" class="transition-colors hover:text-ink">julientridat.com</a>
+    </div>
+  </div>
+</footer>
