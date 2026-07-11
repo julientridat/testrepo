@@ -13,7 +13,12 @@ export const FAQ_ITEMS = [
   {
     question: "Est-ce que ça remplace un recrutement ?",
     answer:
-      "Dans la plupart des cas, oui : vous accédez à un profil marketing senior sans risque RH, sans onboarding et sans délai — à un coût bien inférieur à un poste équivalent.",
+      "Oui, et d'abord celui d'un chargé de marketing junior : présentations, contenus, pages web, réseaux sociaux — toute la production quotidienne est couverte, sans risque RH, sans onboarding, sans encadrement à assurer. Avec une différence : le niveau livré est senior, la stratégie est incluse.",
+  },
+  {
+    question: "Que puis-je vous demander au quotidien ?",
+    answer:
+      "Tout ce que vous confieriez à un chargé de marketing : présentations et documents commerciaux (PowerPoint, pitch decks, plaquettes), web et design (maquettes, landing pages, refonte de pages, petits sites vitrines), contenu et réseaux sociaux, emails et campagnes, automatisations IA, et le pilotage stratégique qui va avec.",
   },
   {
     question: "Que contient le Starter Pack offert ?",
@@ -34,6 +39,11 @@ export const FAQ_ITEMS = [
     question: "L'IA ne risque-t-elle pas de dénaturer mon image ?",
     answer:
       "Au contraire. L'IA accélère la production d'assets de qualité, mais c'est une expertise senior qui garantit la cohérence stratégique et assure la validation finale de chaque livrable.",
+  },
+  {
+    question: "Pouvez-vous créer ou refondre un site web ?",
+    answer:
+      "Oui : maquettes, landing pages, refonte de vos pages existantes et petits sites vitrines font partie des livrables. Deux exceptions : les applications et les e-commerce complexes, qui relèvent d'un projet de développement à part entière.",
   },
   {
     question: "Gérez-vous la publicité et la prospection ?",
