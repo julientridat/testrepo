@@ -1,7 +1,8 @@
 # MarketingJoy
 
 > Direction marketing externalisée en abonnement, pour PME et dirigeants B2B en France.
-> Stratégie senior + production augmentée par l'IA, pilotée par Julien Tridat (https://julientridat.com).
+> Remplace le poste de chargé de marketing junior — avec un niveau senior : stratégie
+> + production augmentée par l'IA, pilotée par Julien Tridat (https://julientridat.com).
 
 ## L'offre
 
@@ -12,12 +13,15 @@
 
 ## Livrables couverts
 
-Campagnes d'acquisition, séquences email et LinkedIn, landing pages et tunnels express,
-pitch decks et assets de vente, contenus et ligne éditoriale, lancements de produit,
-automatisations IA, analyses concurrentielles, scripts commerciaux.
+- Présentations & documents : PowerPoint, pitch decks, one-pagers, plaquettes, argumentaires.
+- Web & design : maquettes, landing pages, tunnels express, refonte de pages, petits sites vitrines.
+- Contenu & réseaux sociaux : posts LinkedIn, visuels prêts à publier, articles experts, ligne éditoriale, animation.
+- Emails & campagnes : séquences de prospection, newsletters, campagnes d'acquisition, créas publicitaires.
+- IA & automatisations : automatisation des tâches répétitives, assistants et prompts sur mesure, formation des équipes.
+- Stratégie & pilotage : positionnement, plan d'action 30 jours, analyses concurrentielles, réunion mensuelle.
 
-Publicité Meta/Google couverte au niveau créatif uniquement (pas d'achat média).
-Pas de création de site complet (landing pages et mini-sites uniquement).
+Limites : publicité Meta/Google couverte au niveau créatif uniquement (pas d'achat média) ;
+envoi de la prospection côté client ; pas d'application ni d'e-commerce complexe.
 
 ## Contact
 
