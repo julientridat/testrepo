@@ -1,0 +1,29 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { SCHEDULER_URL } from "@/lib/site";
+---
+
+<BaseLayout title="Page introuvable — MarketingJoy" description="Cette page n'existe pas ou plus.">
+  <main id="contenu" class="flex min-h-screen flex-col items-center justify-center px-5 text-center">
+    <p class="text-xs font-medium uppercase tracking-[0.22em] text-joy">Erreur 404</p>
+    <h1 class="mt-4 text-4xl font-light tracking-[-0.03em] sm:text-5xl">
+      Cette page n'existe <em>pas</em>.
+    </h1>
+    <p class="mt-6 max-w-md text-ink-2">
+      Le lien est peut-être obsolète. Retournez à l'accueil ou réservez directement votre appel découverte.
+    </p>
+    <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+      <a href="/" class="rounded-full border border-line px-6 py-3 text-sm text-ink transition-colors hover:border-joy/50 hover:text-joy">
+        Retour à l'accueil
+      </a>
+      <a
+        href={SCHEDULER_URL}
+        target="_blank"
+        rel="noopener"
+        class="rounded-full bg-joy px-6 py-3 text-sm font-medium text-black transition-transform hover:scale-[1.03]"
+      >
+        Réserver 30 minutes
+      </a>
+    </div>
+  </main>
+</BaseLayout>
