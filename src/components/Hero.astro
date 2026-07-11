@@ -1,0 +1,49 @@
+---
+import { SCHEDULER_URL, PRICE } from "@/lib/site";
+---
+
+<section class="mx-auto max-w-6xl px-5 pt-24 pb-20 text-center sm:px-8 sm:pt-32 sm:pb-28">
+  <p class="mb-6 text-xs font-medium uppercase tracking-[0.22em] text-joy">
+    Direction marketing en abonnement
+  </p>
+  <h1 class="mx-auto max-w-4xl text-5xl font-light leading-[1.05] tracking-[-0.03em] sm:text-7xl">
+    Votre direction marketing.<br />
+    <em>Sans recruter.</em>
+  </h1>
+  <p class="mx-auto mt-8 max-w-2xl text-lg leading-relaxed text-ink-2">
+    Un directeur marketing senior pilote votre stratégie, l'IA accélère la production.
+    Vous demandez, c'est livré en 48–72 h. Un prix fixe, zéro engagement.
+  </p>
+  <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+    <a
+      href={SCHEDULER_URL}
+      target="_blank"
+      rel="noopener"
+      class="rounded-full bg-joy px-8 py-4 text-base font-medium text-black transition-transform hover:scale-[1.03]"
+    >
+      Réserver 30 minutes
+    </a>
+    <a
+      href="#offre"
+      class="rounded-full border border-line px-8 py-4 text-base text-ink transition-colors hover:border-joy/50 hover:text-joy"
+    >
+      Voir l'offre
+    </a>
+  </div>
+  <p class="mt-4 text-sm text-ink-3">Appel découverte offert — on vérifie ensemble que le modèle vous convient.</p>
+
+  <dl class="mx-auto mt-16 grid max-w-3xl grid-cols-1 gap-4 sm:grid-cols-3">
+    <div class="rounded-2xl border border-line bg-card p-6">
+      <dt class="text-2xl font-light tracking-[-0.03em]">48–72 h</dt>
+      <dd class="mt-1 text-sm text-ink-3">par livrable, pas par réunion</dd>
+    </div>
+    <div class="rounded-2xl border border-line bg-card p-6">
+      <dt class="text-2xl font-light tracking-[-0.03em]">{PRICE} € <span class="text-base text-ink-3">HT/mois</span></dt>
+      <dd class="mt-1 text-sm text-ink-3">tout compris, zéro frais caché</dd>
+    </div>
+    <div class="rounded-2xl border border-line bg-card p-6">
+      <dt class="text-2xl font-light tracking-[-0.03em]">Pause libre</dt>
+      <dd class="mt-1 text-sm text-ink-3">sans engagement, résiliable en un clic</dd>
+    </div>
+  </dl>
+</section>

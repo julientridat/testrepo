@@ -1,0 +1,27 @@
+---
+import { SCHEDULER_URL, CONTACT_EMAIL } from "@/lib/site";
+---
+
+<section class="border-t border-line">
+  <div class="mx-auto max-w-6xl px-5 py-24 text-center sm:px-8 sm:py-32">
+    <h2 class="mx-auto max-w-3xl text-4xl font-light leading-[1.1] tracking-[-0.03em] sm:text-6xl">
+      Arrêtez de gérer votre marketing.<br />
+      Commencez à <em>piloter votre croissance</em>.
+    </h2>
+    <p class="mx-auto mt-8 max-w-xl text-lg leading-relaxed text-ink-2">
+      Vérifions ensemble en 30 minutes si votre structure est prête pour l'accélération MarketingJoy.
+    </p>
+    <a
+      href={SCHEDULER_URL}
+      target="_blank"
+      rel="noopener"
+      class="mt-10 inline-block rounded-full bg-joy px-10 py-4 text-lg font-medium text-black transition-transform hover:scale-[1.03]"
+    >
+      Réserver mon appel découverte
+    </a>
+    <p class="mt-6 text-sm text-ink-3">
+      Vous préférez écrire ?
+      <a href={`mailto:${CONTACT_EMAIL}`} class="text-joy underline-offset-4 hover:underline">{CONTACT_EMAIL}</a>
+    </p>
+  </div>
+</section>

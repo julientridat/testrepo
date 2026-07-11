@@ -1,0 +1,47 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Header from "@/components/Header.astro";
+import Hero from "@/components/Hero.astro";
+import Probleme from "@/components/Probleme.astro";
+import Methode from "@/components/Methode.astro";
+import Livrables from "@/components/Livrables.astro";
+import Offre from "@/components/Offre.astro";
+import Cibles from "@/components/Cibles.astro";
+import APropos from "@/components/APropos.astro";
+import FAQ from "@/components/FAQ.astro";
+import FinalCTA from "@/components/FinalCTA.astro";
+import Footer from "@/components/Footer.astro";
+import { SITE } from "@/lib/site";
+import { FAQ_ITEMS } from "@/lib/faq";
+
+const faqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQ_ITEMS.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: { "@type": "Answer", text: item.answer },
+  })),
+};
+---
+
+<BaseLayout
+  title={SITE.title}
+  description={SITE.description}
+  canonical={SITE.url}
+  jsonLd={[faqJsonLd]}
+>
+  <Header />
+  <main id="contenu">
+    <Hero />
+    <Probleme />
+    <Methode />
+    <Livrables />
+    <Offre />
+    <Cibles />
+    <APropos />
+    <FAQ />
+    <FinalCTA />
+  </main>
+  <Footer />
+</BaseLayout>

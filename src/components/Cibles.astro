@@ -1,0 +1,50 @@
+---
+const profils = [
+  {
+    title: "Dirigeants de PME",
+    sub: "Industrie, services, B2B",
+    points: ["Clarifier le message", "Moderniser l'image", "Générer des leads qualifiés"],
+    conclusion: "Je deviens votre bras droit marketing pour structurer la croissance.",
+  },
+  {
+    title: "Équipes marketing",
+    sub: "Besoin de renfort ou d'IA",
+    points: ["Accélérer la production", "Débloquer le backlog", "Monter en compétence sur l'IA"],
+    conclusion: "Je m'intègre à votre équipe pour absorber le surplus de charge.",
+  },
+  {
+    title: "Consultants & cabinets",
+    sub: "Expertise & crédibilité",
+    points: ["Autorité sur LinkedIn", "Tunnel de conversion", "Webinaires & newsletters"],
+    conclusion: "Je professionnalise votre visibilité pour justifier vos tarifs premium.",
+  },
+];
+---
+
+<section class="border-t border-line bg-card/40">
+  <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
+    <p class="mb-4 text-xs font-medium uppercase tracking-[0.22em] text-joy">Pour qui</p>
+    <h2 class="max-w-3xl text-3xl font-light leading-tight tracking-[-0.03em] sm:text-5xl">
+      Pensé pour ceux qui veulent des <em>résultats</em>, pas des réunions.
+    </h2>
+    <div class="mt-14 grid grid-cols-1 gap-4 md:grid-cols-3">
+      {
+        profils.map((p) => (
+          <div class="flex flex-col rounded-2xl border border-line bg-background p-8">
+            <h3 class="text-lg font-medium">{p.title}</h3>
+            <p class="mt-1 text-sm text-joy">{p.sub}</p>
+            <ul class="mt-5 space-y-2 text-sm text-ink-2">
+              {p.points.map((point) => (
+                <li>
+                  <span aria-hidden="true" class="mr-2 text-joy">—</span>
+                  {point}
+                </li>
+              ))}
+            </ul>
+            <p class="mt-6 border-t border-line pt-5 text-sm leading-relaxed text-ink-3">{p.conclusion}</p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>

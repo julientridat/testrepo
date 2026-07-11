@@ -1,0 +1,69 @@
+---
+import { SCHEDULER_URL, PRICE } from "@/lib/site";
+
+const features = [
+  { title: "Demandes illimitées", desc: "Une demande active à la fois, pour aller vite et bien." },
+  { title: "Livraison 48–72 h", desc: "J+7 maximum pour les missions complexes." },
+  { title: "Direction marketing incluse", desc: "Réunion stratégique mensuelle, cap tenu dans la durée." },
+  { title: "Révisions illimitées", desc: "Tant que cela reste cohérent avec la stratégie." },
+  { title: "Jusqu'à 2 utilisateurs", desc: "Votre équipe soumet ses demandes directement." },
+  { title: "Accès direct", desc: "Slack, email ou WhatsApp. Pas de ticket, pas d'intermédiaire." },
+];
+---
+
+<section id="offre" class="scroll-mt-20">
+  <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
+    <p class="mb-4 text-xs font-medium uppercase tracking-[0.22em] text-joy">L'offre</p>
+    <h2 class="max-w-3xl text-3xl font-light leading-tight tracking-[-0.03em] sm:text-5xl">
+      Une seule offre. <em>Un no-brainer.</em>
+    </h2>
+    <p class="mt-6 max-w-2xl text-lg leading-relaxed text-ink-2">
+      Moins cher qu'un recrutement senior, plus rapide qu'une agence, plus stratégique qu'un freelance.
+      Et vous arrêtez quand vous voulez.
+    </p>
+
+    <div class="mt-14 overflow-hidden rounded-2xl border border-joy/40 bg-card">
+      <div class="grid grid-cols-1 lg:grid-cols-[1.1fr_1fr]">
+        <div class="border-b border-line p-8 sm:p-12 lg:border-r lg:border-b-0">
+          <h3 class="text-xl font-medium">Direction marketing externalisée</h3>
+          <p class="mt-2 text-sm text-ink-3">Expertise senior · Production IA · Livraison 48–72 h</p>
+          <p class="mt-8 text-6xl font-light tracking-[-0.03em]">
+            {PRICE} €
+            <span class="text-lg text-ink-3">HT/mois</span>
+          </p>
+          <div class="mt-8 rounded-2xl border border-joy/30 bg-joy/5 p-6">
+            <p class="text-sm font-medium uppercase tracking-[0.22em] text-joy">Starter Pack offert</p>
+            <p class="mt-2 text-sm leading-relaxed text-ink-2">
+              Les 7 premiers jours : audit complet, positionnement, plan de production 30 jours,
+              kit créatif IA. Les livrables restent à vous, même si vous arrêtez.
+            </p>
+          </div>
+          <a
+            href={SCHEDULER_URL}
+            target="_blank"
+            rel="noopener"
+            class="mt-8 inline-block w-full rounded-full bg-joy px-8 py-4 text-center text-base font-medium text-black transition-transform hover:scale-[1.02]"
+          >
+            Réserver 30 minutes
+          </a>
+          <p class="mt-4 text-center text-sm text-ink-3">
+            Sans engagement · Pause à tout moment · Résiliable en un clic
+          </p>
+        </div>
+        <ul class="grid grid-cols-1 content-center gap-6 p-8 sm:grid-cols-2 sm:p-12 lg:grid-cols-1 xl:grid-cols-2">
+          {
+            features.map((f) => (
+              <li>
+                <p class="font-medium">
+                  <span aria-hidden="true" class="mr-2 text-joy">✓</span>
+                  {f.title}
+                </p>
+                <p class="mt-1 text-sm leading-relaxed text-ink-3">{f.desc}</p>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
