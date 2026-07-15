@@ -1,7 +1,7 @@
 export const SITE = {
   url: "https://marketingjoy.fr",
   name: "MarketingJoy",
-  title: "MarketingJoy — Votre direction marketing en abonnement",
+  title: "Direction marketing externalisée en abonnement — MarketingJoy",
   description:
     "Direction marketing senior + production augmentée par l'IA, en abonnement à prix fixe. Vous demandez, c'est livré en 48–72 h. Sans engagement, pause à tout moment.",
 } as const;
@@ -30,7 +30,7 @@ export const SERVICE_JSONLD = {
   founder: {
     "@type": "Person",
     name: "Julien Tridat",
-    jobTitle: "Directeur marketing à temps partagé",
+    jobTitle: "Directeur marketing externalisé",
     url: "https://julientridat.com",
   },
   sameAs: ["https://julientridat.com"],
